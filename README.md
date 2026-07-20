@@ -1,2 +1,2 @@
-# RTK_IMU_Datasets
-GNSS RTK/IMU datasets collected in various real world scenarios using different type of sensors
+# GNSS and IMU Datasets
+Collected for vehicular positioning applications. Welcome to play it with algorithms.
